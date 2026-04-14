@@ -1,0 +1,57 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Austin Emig\\Desktop\\Visual Studio Projects\\Email Scraper\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A1079F23-F8D2-448D-BF17-F926411205D9}|Email Scraper.csproj|c:\\users\\austin emig\\desktop\\visual studio projects\\email scraper\\emailscraper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A1079F23-F8D2-448D-BF17-F926411205D9}|Email Scraper.csproj|solutionrelative:emailscraper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A1079F23-F8D2-448D-BF17-F926411205D9}|Email Scraper.csproj|c:\\users\\austin emig\\desktop\\visual studio projects\\email scraper\\emailscraper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A1079F23-F8D2-448D-BF17-F926411205D9}|Email Scraper.csproj|solutionrelative:emailscraper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EmailScraper.cs",
+              "DocumentMoniker": "C:\\Users\\Austin Emig\\Desktop\\Visual Studio Projects\\Email Scraper\\EmailScraper.cs",
+              "RelativeDocumentMoniker": "EmailScraper.cs",
+              "ToolTip": "C:\\Users\\Austin Emig\\Desktop\\Visual Studio Projects\\Email Scraper\\EmailScraper.cs",
+              "RelativeToolTip": "EmailScraper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T17:18:23.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EmailScraper.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Austin Emig\\Desktop\\Visual Studio Projects\\Email Scraper\\EmailScraper.cs",
+              "RelativeDocumentMoniker": "EmailScraper.cs",
+              "ToolTip": "C:\\Users\\Austin Emig\\Desktop\\Visual Studio Projects\\Email Scraper\\EmailScraper.cs [Design]",
+              "RelativeToolTip": "EmailScraper.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-14T17:12:39.768Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
